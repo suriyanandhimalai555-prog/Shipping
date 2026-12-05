@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Pencil, Check, X, Loader2, Plus } from 'lucide-react';
 
-const API_BASE = `${process.env.REACT_APP_API_BASE}/api/shipping`;
+const API_BASE = `${process.env.VITE_APP_BASE_URL}/api/shipping`;
 
 const RateCardManager = () => {
   const [rates, setRates] = useState([]);

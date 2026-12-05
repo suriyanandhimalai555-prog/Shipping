@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { MapPin, Package, IndianRupee, ArrowRight, Loader2, AlertCircle } from 'lucide-react';
 
-const API_BASE = `${process.env.REACT_APP_API_BASE}/api/shipping`;
+const API_BASE = `${process.env.VITE_APP_BASE_URL}/api/shipping`;
 
 const ShippingCalculator = () => {
   const [pickupPincode, setPickupPincode] = useState('');
